@@ -60,6 +60,12 @@ function firma(d, office, corto) {
   const v = voz(d.segmento), a = d.agente || {};
   if (d.operacion === "temporal") v.coord = d.segmento === "sur" ? "Te mandamos disponibilidad y tarifas al instante." : "Te enviamos disponibilidad y tarifas al instante.";
   const wa = a.whatsapp || "[WhatsApp]";
+  if (!a.whatsapp) {
+    // Pieza institucional sin agente: CTA a mensaje directo / link de la bio
+    const dm = d.segmento === "sur" ? "Escribinos por mensaje directo o al link de la bio." : "Escríbenos por mensaje directo o al link de la bio.";
+    return corto ? [`📲 ${dm}`, `${office.nombre || "KEYMEX Caribe"} · @keymexamerica`]
+      : [`📲 ${dm}`, "", office.nombre || "KEYMEX Caribe", office.tagline ? office.tagline.charAt(0) + office.tagline.slice(1).toLowerCase() + "." : "", "@keymexamerica"];
+  }
   if (corto) return [`📲 WhatsApp ${wa}${a.nombre ? ` · ${a.nombre}` : ""}`, `${office.nombre || "KEYMEX Caribe"} · @keymexamerica`];
   return [
     `📲 ${v.escribi} al ${wa}${a.nombre ? ` (${a.nombre})` : ""} o al link de la bio. ${v.coord}`,
@@ -145,20 +151,21 @@ export function captionGenerica(kind, d, office, red = "instagram") {
 /* ---------- Carrusel por guion ---------- */
 export function captionCarrusel(slides, d, office, red = "instagram") {
   const v = voz(d.segmento);
-  const tags = hashtagsNicho({ ...d, tipo: d.tipo || "villa" }, d.tema === "educativo" ? "pasos" : "propiedad").join(" ");
+  const tags = (Array.isArray(d.hashtags) && d.hashtags.length ? d.hashtags.slice(0, 5) : hashtagsNicho({ ...d, tipo: d.tipo || "villa" }, d.tema === "educativo" ? "pasos" : "propiedad")).join(" ");
   const portada = slides.find((s) => s.tipo === "PORTADA");
   const titulo = clean(portada?.valor || slides[0]?.valor || "");
   const resumen = [];
   let n = 0;
   for (const s of slides) {
-    if (s.tipo === "PASO") resumen.push(`${++n}️⃣ ${clean(s.valor)}`);
+    if (s.tipo === "PASO" && s.kicker && !/\d/.test(s.kicker)) resumen.push(`👀 ${s.kicker.charAt(0).toUpperCase() + s.kicker.slice(1).toLowerCase()}: ${clean(s.valor).toLowerCase()}. ${clean(s.texto)}`.trim());
+    else if (s.tipo === "PASO") resumen.push(`${++n}️⃣ ${clean(s.valor)}${s.texto && red !== "tiktok" ? ` — ${clean(s.texto)}` : ""}`);
     else if (s.tipo === "DATO") resumen.push(`📌 ${clean(s.valor)} ${clean(s.texto)}`.trim());
     else if (s.tipo === "LISTA") resumen.push(...s.items.map((x) => `• ${clean(x)}`));
   }
   const cierre = slides.find((s) => s.tipo === "CIERRE");
   if (red === "tiktok") return join([`${titulo} 👇`, cierre ? clean(cierre.valor) : null, ...firma(d, office, true), "", tags]);
   return join([
-    titulo, portada?.bajada ? clean(portada.bajada) : null, "",
+    titulo, portada?.bajada || portada?.texto ? clean(portada.bajada || portada.texto) : null, "",
     red === "instagram" ? `${v.desliza} 👉` : null, "",
     ...resumen, resumen.length ? "" : null,
     cierre ? clean(cierre.valor) + (cierre.texto ? `. ${clean(cierre.texto)}` : "") : null,

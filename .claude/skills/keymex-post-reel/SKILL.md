@@ -33,6 +33,8 @@ Si el usuario manda un texto con bloques separados por `---` que empiezan con PO
 - Guardarlo en `propiedades/<slug>/guion.txt`, fotos en `fotos/01.jpg…` (FOTO: 1 = 01.jpg) y `carrusel.json` con `agente` {nombre, whatsapp, email}, `segmento`, `operacion` (venta|alquiler|temporal), `tipo`, `zona`, `confotur`.
 - Correr `node carrusel.mjs propiedades/<slug>` → `salida-carrusel/NN-tipo.png` (1080×1350) + `copy-instagram.txt`, `copy-tiktok.txt`, `copy-facebook.txt`.
 - Formato completo y ejemplo: `app/src/lib/carrusel.js` (EJEMPLO_CARRUSEL). Reglas: `*texto*` = script dorada (una por título), LISTA con ítems `- ` (máx. 7), máx. 10 slides; si falta CIERRE se agrega solo con el contacto.
+- Estilo **editorial** (`ESTILO: editorial` al inicio del guion o `"estilo": "editorial"` en carrusel.json): foto arriba + filete dorado + bloque de color (tinta / rojo oscuro / rojo) o foto a pantalla completa; título en dos voces (Montserrat Black + itálica fina dorada con `*…*`); claves `KICKER:` (ej. REQUISITO 2 DE 6), `DESTACADO:` y `LAYOUT: full|split`. Es el estilo para educativos tipo "requisitos / pasos". Ejemplo: `propiedades/bono-primera-vivienda`.
+- Piezas institucionales sin agente: el copy invita a escribir por mensaje directo. `"hashtags": [5]` en carrusel.json fija hashtags propios del tema.
 - Si el usuario pide un carrusel pero no manda guion, escribirlo yo en ese formato a partir de su pedido, mostrárselo y generar.
 
 ## Copy por red y operación

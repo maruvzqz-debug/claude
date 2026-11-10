@@ -8,14 +8,17 @@
 //   FOTO: n                 LEYENDA: …
 //   FRASE: frase en script  FOTO: n (opcional)
 //   CIERRE: llamado a la acción   TEXTO: …
-// Líneas que empiezan con # se ignoran. La línea "CARRUSEL: …" del inicio es opcional.
+// Líneas que empiezan con # se ignoran. Al inicio, opcionales: "CARRUSEL: título" y "ESTILO: editorial".
+// Claves extra (estilo editorial): KICKER (antetítulo dorado, ej. "REQUISITO 2 DE 6"), DESTACADO (línea en negrita
+// debajo del texto) y LAYOUT: full | split (foto a pantalla completa o foto arriba + bloque de color abajo).
 export const TIPOS = ["PORTADA", "PASO", "DATO", "LISTA", "TEXTO", "FOTO", "FRASE", "CIERRE"];
-const CLAVES = ["BAJADA", "TEXTO", "ICONO", "FOTO", "LEYENDA"];
+const CLAVES = ["BAJADA", "TEXTO", "ICONO", "FOTO", "LEYENDA", "KICKER", "DESTACADO", "LAYOUT"];
+export const ESTILOS = { clasico: "Clásico", editorial: "Editorial (foto + bloque de color)" };
 export const MAX_SLIDES = 10;
 
 export function parseCarrusel(src = "") {
   const errors = [], warnings = [];
-  let titulo = "";
+  let titulo = "", estilo = "";
   const lines = src.replace(/\r/g, "").split("\n");
   const blocks = [];
   let cur = [];
@@ -24,6 +27,8 @@ export function parseCarrusel(src = "") {
     if (/^\s*#/.test(l)) return;
     const m = /^\s*CARRUSEL\s*:\s*(.*)$/i.exec(l);
     if (m && !blocks.length && !cur.some((x) => x.t.trim())) { titulo = m[1].trim(); return; }
+    const e = /^\s*ESTILO\s*:\s*(.*)$/i.exec(l);
+    if (e && !blocks.length && !cur.some((x) => x.t.trim())) { estilo = /editorial/i.test(e[1]) ? "editorial" : "clasico"; return; }
     cur.push({ t: l, n: i + 1 });
   });
   if (cur.length) blocks.push(cur);
@@ -35,7 +40,7 @@ export function parseCarrusel(src = "") {
     const head = /^\s*([A-ZÁÉÍÓÚÑ]+)\s*:\s*(.*)$/i.exec(body[0].t);
     const tipo = head ? head[1].toUpperCase().normalize("NFD").replace(/[̀-ͯ]/g, "") : "";
     if (!TIPOS.includes(tipo)) { errors.push(`Línea ${body[0].n}: el bloque tiene que empezar con un tipo (${TIPOS.join(", ")}). Encontré “${body[0].t.trim().slice(0, 40)}”.`); continue; }
-    const s = { tipo, valor: head[2].trim(), texto: "", bajada: "", icono: "", foto: null, leyenda: "", items: [], linea: body[0].n };
+    const s = { tipo, valor: head[2].trim(), texto: "", bajada: "", icono: "", foto: null, leyenda: "", kicker: "", destacado: "", layout: "", items: [], linea: body[0].n };
     const libres = [];
     for (const x of body.slice(1)) {
       const kv = /^\s*([A-ZÁÉÍÓÚÑ]+)\s*:\s*(.*)$/i.exec(x.t);
@@ -58,10 +63,10 @@ export function parseCarrusel(src = "") {
   if (slides.length > MAX_SLIDES) { errors.push(`Hay ${slides.length} slides: Instagram permite hasta ${MAX_SLIDES}. Uní o borrá ${slides.length - MAX_SLIDES}.`); }
   // Si falta el cierre y hay lugar, lo agregamos para que nunca falte el contacto
   if (slides.length && slides.length < MAX_SLIDES && !slides.some((s) => s.tipo === "CIERRE")) {
-    slides.push({ tipo: "CIERRE", valor: "", texto: "", bajada: "", icono: "", foto: null, leyenda: "", items: [], linea: 0, auto: true });
+    slides.push({ tipo: "CIERRE", valor: "", texto: "", bajada: "", icono: "", foto: null, leyenda: "", kicker: "", destacado: "", layout: "", items: [], linea: 0, auto: true });
     warnings.push("No había CIERRE: agregué una slide final con el contacto del agente.");
   }
-  return { titulo, slides: slides.slice(0, MAX_SLIDES), errors, warnings };
+  return { titulo, estilo, slides: slides.slice(0, MAX_SLIDES), errors, warnings };
 }
 
 export const EJEMPLO_CARRUSEL = `CARRUSEL: Invertir desde Argentina

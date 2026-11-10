@@ -9,6 +9,7 @@ import { FotoSlide } from "./templates/Otras.jsx";
 import { captionPropiedad, captionCarrusel, REDES } from "./lib/caption.js";
 import { parseCarrusel } from "./lib/carrusel.js";
 import CarruselSlide from "./templates/Carrusel.jsx";
+import EditorialSlide from "./templates/Editorial.jsx";
 
 window.__kxCaption = (d, office, red = "instagram") => captionPropiedad(d, office, red);
 window.__kxRedes = Object.keys(REDES);
@@ -28,9 +29,9 @@ export default function RenderHost() {
   if (!props) return null;
   const { kind, d, office, fmt = "story", scene, p } = props;
   return (
-    <div id="kx-render" style={{ display: "inline-block" }}>
+    <div id="kx-render" style={{ display: "inline-block" }} data-estilo={props.estilo || ""}>
       <style>{"html,body{background:transparent!important;margin:0}"}</style>
-      {kind === "carrusel" ? <CarruselSlide {...props.slide} d={d} office={office} fotos={d.fotos} /> : kind === "reel" ? <ReelScene scene={scene} d={d} office={office} p={p} /> : kind === "foto" ? <FotoSlide src={props.src} fmt={fmt} /> : kind === "lote" ? <Lote d={d} office={office} fmt={fmt} /> : <Ficha d={d} office={office} fmt={fmt} />}
+      {kind === "carrusel" ? (props.estilo === "editorial" ? <EditorialSlide {...props.slide} d={d} office={office} fotos={d.fotos} /> : <CarruselSlide {...props.slide} d={d} office={office} fotos={d.fotos} />) : kind === "reel" ? <ReelScene scene={scene} d={d} office={office} p={p} /> : kind === "foto" ? <FotoSlide src={props.src} fmt={fmt} /> : kind === "lote" ? <Lote d={d} office={office} fmt={fmt} /> : <Ficha d={d} office={office} fmt={fmt} />}
     </div>
   );
 }

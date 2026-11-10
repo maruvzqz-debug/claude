@@ -1,0 +1,49 @@
+CARRUSEL: Bono Primera Vivienda
+ESTILO: editorial
+---
+PORTADA: ¿Te toca *el bono?*
+KICKER: KEYMEX Caribe · Vivienda
+TEXTO: Seis requisitos que pide la DGII para el Bono Primera Vivienda.
+ICONO: casa
+---
+PASO: Tu *primera vivienda*
+KICKER: Requisito 1 de 6
+TEXTO: No puedes tener otra vivienda registrada a tu nombre.
+ICONO: llave
+---
+PASO: Proyecto *calificado*
+KICKER: Requisito 2 de 6
+TEXTO: De bajo costo, con fideicomiso y registrado en la DGII.
+ICONO: niveles
+---
+PASO: Dentro *del tope*
+KICKER: Requisito 3 de 6
+TEXTO: El precio no puede pasar el tope de bajo costo, que se actualiza cada año.
+ICONO: dinero
+---
+PASO: Inscrito *en el RNC*
+KICKER: Requisito 4 de 6
+TEXTO: Y al día con la DGII.
+ICONO: documento
+---
+PASO: Para vivir *en ella*
+KICKER: Requisito 5 de 6
+TEXTO: Tú o tu familia cercana.
+DESTACADO: No es para alquilar.
+ICONO: area_social
+---
+PASO: Aquí *o afuera*
+KICKER: Requisito 6 de 6
+TEXTO: Vale si vives en RD o si eres dominicano residente en el exterior.
+ICONO: avion
+LAYOUT: full
+---
+PASO: Lo pide *la fiduciaria*
+KICKER: Ojo
+TEXTO: No tú. Ella entrega los papeles a la DGII por ti.
+ICONO: firma
+---
+CIERRE: Guárdalo *y compártelo*
+KICKER: Para guardar
+TEXTO: ¿Buscas un proyecto que califique? Te ayudamos a encontrarlo.
+ICONO: estrella

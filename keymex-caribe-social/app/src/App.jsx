@@ -8,8 +8,9 @@ import { BRAND } from "./templates/common.jsx";
 import { Icon, AMENIDADES, ICON_NAMES } from "./components/Icons.jsx";
 import { FORMATS, SAFE, slugify, OPERACIONES, PERIODOS } from "./lib/format.js";
 import { captionPropiedad, captionGenerica, captionCarrusel, SEGMENTOS, REDES, hashtagsNicho } from "./lib/caption.js";
-import { parseCarrusel, EJEMPLO_CARRUSEL, TIPOS } from "./lib/carrusel.js";
+import { parseCarrusel, EJEMPLO_CARRUSEL, TIPOS, ESTILOS } from "./lib/carrusel.js";
 import CarruselSlide from "./templates/Carrusel.jsx";
+import EditorialSlide from "./templates/Editorial.jsx";
 import { validate, checkContrast } from "./lib/validate.js";
 import { nodeToPng, dataUrlToBytes, zipAndDownload } from "./lib/exporter.js";
 import { parseCSV, sampleCSV } from "./lib/csv.js";
@@ -141,11 +142,16 @@ function slidesFor(kind, d, office, fmt) {
     return s;
   }
   if (kind === "carrusel") {
-    const { slides } = parseCarrusel(d.guion);
-    let paso = 0;
+    const { slides, estilo } = parseCarrusel(d.guion);
+    const ed = (d.estilo || estilo) === "editorial";
+    let paso = 0, split = 0;
     return slides.map((s, i) => {
       const pasoN = s.tipo === "PASO" ? ++paso : 0;
-      return { name: `${String(i + 1).padStart(2, "0")}-${s.tipo.toLowerCase()}`, el: <CarruselSlide s={s} i={i} n={slides.length} d={d} office={office} fotos={fotos} pasoN={pasoN} /> };
+      const isFull = s.layout ? s.layout === "full" : ["PORTADA", "CIERRE", "FRASE"].includes(s.tipo);
+      const el = ed
+        ? <EditorialSlide s={s} i={i} n={slides.length} d={d} office={office} fotos={fotos} splitIdx={isFull ? 0 : split++} />
+        : <CarruselSlide s={s} i={i} n={slides.length} d={d} office={office} fotos={fotos} pasoN={pasoN} />;
+      return { name: `${String(i + 1).padStart(2, "0")}-${s.tipo.toLowerCase()}`, el };
     });
   }
   if (kind === "hook") return [{ name: "01-hook", el: <Hook d={d} office={office} fmt={fmt} /> }];
@@ -492,6 +498,7 @@ function CarruselForm({ d, set }) {
         <Sel label="Tipo" value={d.tipo || "villa"} onChange={(v) => set({ tipo: v })} options={{ villa: "Villa", apartamento: "Apartamento", casa: "Casa", adosado: "Adosado", penthouse: "Penthouse", lote: "Lote" }} />
         <F label="Zona" value={d.zona} onChange={(v) => set({ zona: v })} />
       </div>
+      <Sel label="Estilo de las placas" value={d.estilo || parseCarrusel(d.guion).estilo || "clasico"} onChange={(v) => set({ estilo: v })} options={ESTILOS} />
       <label className="f" htmlFor="guion">Guion
         <textarea id="guion" value={d.guion || ""} onChange={(e) => set({ guion: e.target.value })} rows={18} spellCheck={false}
           style={{ fontFamily: "ui-monospace, SFMono-Regular, Menlo, monospace", fontSize: 13, lineHeight: 1.5 }} />
@@ -513,6 +520,7 @@ function CarruselForm({ d, set }) {
           <li><code>FOTO: 3</code> · <code>LEYENDA:</code></li>
           <li><code>FRASE:</code> frase en script · <code>FOTO:</code> opcional</li>
           <li><code>CIERRE:</code> llamado a la acción · <code>TEXTO:</code> (si falta, se agrega solo con el contacto)</li>
+          <li>Estilo editorial: <code>KICKER:</code> antetítulo dorado (ej. REQUISITO 2 DE 6) · <code>DESTACADO:</code> línea en negrita · <code>LAYOUT: full</code> o <code>split</code></li>
         </ul>
         <p>Tipos válidos: {TIPOS.join(", ")}. Máximo 10 slides.</p>
       </details>

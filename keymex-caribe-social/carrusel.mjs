@@ -16,7 +16,7 @@ const die = (m) => { console.error("✗ " + m); process.exit(1); };
 if (!fs.existsSync(path.join(dir, "guion.txt"))) die("Uso: node carrusel.mjs propiedades/<carpeta>  (requiere guion.txt)");
 if (!fs.existsSync(APP)) die("Falta compilar la app: cd app && npm install && npm run build");
 const cfg = fs.existsSync(path.join(dir, "carrusel.json")) ? JSON.parse(fs.readFileSync(path.join(dir, "carrusel.json"), "utf8")) : {};
-if (!cfg.agente?.nombre || !cfg.agente?.whatsapp) die("Falta agente.nombre y agente.whatsapp en carrusel.json (se pide en cada pieza).");
+if (!cfg.agente?.whatsapp) console.warn("⚠ Sin agente en carrusel.json: el copy invita a escribir por mensaje directo (pieza institucional).");
 const office = JSON.parse(fs.readFileSync(path.join(ROOT, "oficina.json"), "utf8"));
 const chantal = ["CHANTAL.woff2", "CHANTAL.otf", "CHANTAL.ttf"].map((f) => path.join(ROOT, "assets", "fonts", f)).find((f) => fs.existsSync(f));
 if (chantal) office.chantal = `data:font/${path.extname(chantal).slice(1)};base64,${fs.readFileSync(chantal).toString("base64")}`;
@@ -36,13 +36,16 @@ parsed.warnings.forEach((w) => console.warn("⚠ " + w));
 if (parsed.errors.length) { parsed.errors.forEach((e) => console.error("✗ " + e)); await browser.close(); process.exit(1); }
 const missing = parsed.slides.filter((s) => s.foto && !fotos[s.foto - 1]).map((s) => s.foto);
 if (missing.length) console.warn(`⚠ El guion pide FOTO ${[...new Set(missing)].join(", ")} pero hay ${fotos.length} foto(s).`);
-let paso = 0;
+const estilo = cfg.estilo || parsed.estilo || "clasico";
+let paso = 0, split = 0;
 for (const [i, s] of parsed.slides.entries()) {
   const pasoN = s.tipo === "PASO" ? ++paso : 0;
-  await page.evaluate((p) => window.__kxSet(p), { kind: "carrusel", d, office, slide: { s, i, n: parsed.slides.length, pasoN } });
+  const isFull = s.layout ? s.layout === "full" : ["PORTADA", "CIERRE", "FRASE"].includes(s.tipo);
+  const splitIdx = isFull ? 0 : split++;
+  await page.evaluate((p) => window.__kxSet(p), { kind: "carrusel", estilo, d, office, slide: { s, i, n: parsed.slides.length, pasoN, splitIdx } });
   await page.evaluate(async () => { await document.fonts.ready; await Promise.all([...document.images].map((im) => im.decode().catch(() => {}))); });
   await page.waitForTimeout(150);
-  await (await page.$("#kx-render > .kx")).screenshot({ path: path.join(out, `${String(i + 1).padStart(2, "0")}-${s.tipo.toLowerCase()}.png`) });
+  await (await page.$("#kx-render .kx")).screenshot({ path: path.join(out, `${String(i + 1).padStart(2, "0")}-${s.tipo.toLowerCase()}.png`) });
 }
 for (const red of await page.evaluate(() => window.__kxRedes)) {
   fs.writeFileSync(path.join(out, `copy-${red}.txt`), (await page.evaluate(([dd, oo, rr]) => window.__kxCaptionCarrusel(dd, oo, rr), [d, office, red])) + "\n");
