@@ -59,3 +59,23 @@ Primers, paletas de sombras, máscaras de pestañas y más ✨
 #sheglam #maquillaje #makeup #codigodescuento #shein #makeupargentina #descuentos #beauty #fyp #parati
 
 Comentario fijado: Código 973646T 🔗 link en mi perfil
+
+---
+
+## 5. SHEIN – Conjunto de verano (ARS$43.442, -15%)
+
+**Descripción:**
+```
+El conjunto más lindo del verano está VOLANDO 🔥😱
+Top corto escote en V + falda midi con tajo, tejido liviano con brillito dorado ✨
+💰 ARS$43.442 con -15% OFF
+🎁 ¿Primera compra en SHEIN? Tenés CUPÓN del 50% OFF
+👉 Tocá el link de mi bio antes de que se agote tu talle
+
+#shein #sheinargentina #conjunto #outfitverano #modaverano #verano2027 #sheinhaul #ofertas #tiktokmademebuyit #fyp
+```
+
+**Comentario fijado:**
+```
+🛒 Link del conjunto + cupón 50% nuevos usuarios: https://onelink.shein.com/65/6cad8ky9mwqf?ismg_ol=57yPMVY9x71_01_KOC-C
+```
