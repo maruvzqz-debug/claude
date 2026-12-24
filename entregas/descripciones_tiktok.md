@@ -79,3 +79,24 @@ Top corto escote en V + falda midi con tajo, tejido liviano con brillito dorado 
 ```
 🛒 Link del conjunto + cupón 50% nuevos usuarios: https://onelink.shein.com/65/6cad8ky9mwqf?ismg_ol=57yPMVY9x71_01_KOC-C
 ```
+
+---
+
+## 6. SHEIN – Bikini marrón (ARS$22.959, código NNH5SEC)
+
+**Descripción:**
+```
+⚡ VENTA RELÁMPAGO en SHEIN y este bikini está volando 😱🔥
+Cintura alta, tiritas finas y espalda descubierta, en este marrón que queda divino con el bronceado 🤎
+💰 ARS$22.959
+🎁 Usá mi código NNH5SEC en la app de SHEIN
+👉 Tocá el link de mi bio YA, que la oferta termina pronto
+
+#shein #sheinargentina #bikini #trajedebaño #modaverano #verano2027 #playa #sheinhaul #ofertas #fyp
+```
+
+**Comentario fijado:**
+```
+🛒 Link del bikini: https://onelink.shein.com/65/6caefltj1zcu?ismg_ol=4peGA2Ayoqa_01_KOC-C
+🔑 Código: NNH5SEC
+```
