@@ -134,3 +134,22 @@ Todo tu maquillaje en un neceser que entra en la cartera 🖌️
 🛒 Set de brochas: https://onelink.shein.com/65/6car1sqnqipc?ismg_ol=JwJGyNi30k4_01_KOC-C
 🎟️ Código: Z3FSYC5 · 💰 ARS$24.046 (-6%)
 ```
+
+---
+
+## 9. SHEIN – Los favoritos mejor valorados (código 224D3X6)
+
+**Descripción:**
+```
+Si miles de compradoras reales lo eligieron, no falla ⭐⭐⭐⭐⭐
+Los favoritos de SHEIN, los artículos mejor valorados: blazers, minifaldas, carteras y más, a precios irresistibles. Buscá mi código 224D3X6 en la app 🛍️
+👉 Link en mi bio
+
+#sheinfavorites #sheinfinds #sheinhaul #outfitinspo #sheincode
+```
+
+**Comentario fijado:**
+```
+🛒 Favoritos de SHEIN: https://onelink.shein.com/65/6cauw6rov8cx
+🎟️ Código: 224D3X6
+```
