@@ -1,0 +1,17 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css"><style>
+/* Variante Deep Black: el CÓDIGO es protagonista. Zona segura 3:4: y 240–1680 */
+body{background:var(--black);position:relative;overflow:hidden}
+.photo{position:absolute;top:0;left:0;right:0;height:1080px;background:url(__IMG__) __POS__/cover}
+.photo:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,11,11,.55) 0%,rgba(11,11,11,0) 30%,rgba(11,11,11,0) 60%,var(--black) 100%)}
+.kick{position:absolute;top:262px;left:60px;font-family:Mont;font-weight:900;font-size:40px;letter-spacing:6px;color:var(--black);background:var(--blue);padding:10px 22px;border-radius:10px;text-transform:uppercase}
+.hook{position:absolute;top:900px;left:0;right:0;text-align:center;font-family:Anton;font-size:118px;line-height:1;color:var(--latte);text-transform:uppercase}
+.hook em{font-style:normal;color:var(--blue)}
+.card{position:absolute;top:1190px;left:90px;right:90px;height:300px;background:var(--latte);border-radius:30px;border:8px solid var(--sangria);text-align:center}
+.card .lbl{font-family:Serif;font-style:italic;font-size:52px;color:var(--coffee);margin-top:22px}
+.card .code{font-family:Anton;font-size:178px;line-height:1;color:var(--sangria);letter-spacing:6px}
+.sub{position:absolute;top:1545px;left:0;right:0;text-align:center;font-family:Mont;font-weight:800;font-size:46px;color:var(--latte)}
+.sub b{color:var(--black);background:var(--blue);padding:4px 14px;border-radius:10px}
+</style></head><body><div class="photo"></div>
+<div class="kick">__KICK__</div><div class="hook">__L1__<br><em>__L2__</em></div>
+<div class="card"><div class="lbl">mi código</div><div class="code">__CODE__</div></div>
+<div class="sub">__SUB__</div></body></html>

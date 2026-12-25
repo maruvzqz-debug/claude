@@ -153,3 +153,39 @@ Los favoritos de SHEIN, los artículos mejor valorados: blazers, minifaldas, car
 🛒 Favoritos de SHEIN: https://onelink.shein.com/65/6cauw6rov8cx
 🎟️ Código: 224D3X6
 ```
+
+---
+
+## 10. SHEIN – Top de encaje negro Y2K (código S2GQKNZ)
+
+**Descripción:**
+```
+El top negro que combina con TODO 🖤 Encaje floral, tiritas finas, escote en V y dobladillo asimétrico. Ya lleva +50 vendidos. Sale ARS$20.001 y si es tu primera compra tenés cupón de -50%. Usá mi código S2GQKNZ ✨
+👉 Link en mi bio
+
+#lacetop #y2kfashion #sheinfinds #outfitdenoche #sheincode
+```
+
+**Comentario fijado:**
+```
+🛒 Top de encaje negro: https://onelink.shein.com/65/6ceb3km59hxp?ismg_ol=IHmTDCf960y_01_KOC-C
+🎟️ Código: S2GQKNZ · 💰 ARS$20.001 · 🎁 -50% nuevas usuarias
+```
+
+---
+
+## 11. SHEIN – Funda iPhone de lunares azul (código 2339E6V)
+
+**Descripción:**
+```
+Tu celu merece este cambio de look 💙 Funda de lunares blancos sobre azul profundo, estilo coreano, brillante y con doble capa. Para iPhone Pro Max (11 al 18) a solo ARS$8.340, -56% en la venta relámpago. Código 2339E6V 📱
+👉 Link en mi bio
+
+#phonecase #iphonecase #sheinfinds #aesthetic #sheincode
+```
+
+**Comentario fijado:**
+```
+🛒 Funda de lunares: https://onelink.shein.com/65/6cebat27uwpz?ismg_ol=5TOyfkcEk6Z_01_KOC-C
+🎟️ Código: 2339E6V · 💰 ARS$8.340 (-56%)
+```
