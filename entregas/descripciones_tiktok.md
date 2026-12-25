@@ -100,3 +100,23 @@ Cintura alta, tiritas finas y espalda descubierta, en este marrón que queda div
 🛒 Link del bikini: https://onelink.shein.com/65/6caefltj1zcu?ismg_ol=4peGA2Ayoqa_01_KOC-C
 🔑 Código: NNH5SEC
 ```
+
+## 7. SHEIN – Top corsé verde (ARS$22.272, código 97A3R2F)
+
+**Descripción:**
+El corsé verde esmeralda que está volando 💚 Encaje, varillas que marcan la cintura y puro lujo por ARS$22.272 en la venta relámpago de SHEIN. Usá mi código 97A3R2F antes de que se termine ⏳ Link en el comentario fijado 👇
+#shein #sheinargentina #corset #topcorset #outfitdenoche #modaargentina #ofertas #sheinhaul #fyp
+
+**Comentario fijado:**
+🛒 Top corsé verde → https://onelink.shein.com/65/6caqrbvqtzq4?ismg_ol=Bk9XdG9PVQW_01_KOC-C
+🎟️ Código: 97A3R2F · 💰 ARS$22.272 (-5%) · ⚡ Venta relámpago, termina pronto
+
+## 8. SHEIN – Set de 14 brochas BS-MALL (ARS$24.046, código Z3FSYC5)
+
+**Descripción:**
+14 brochas + esponja + neceser transparente para llevar en la cartera 🖌️✨ Cerdas súper suaves y aplicación precisa por ARS$24.046 en la venta relámpago de SHEIN. Con mi código Z3FSYC5 te ahorrás todavía más. Link en el comentario fijado 👇
+#shein #sheinargentina #brochasdemaquillaje #maquillaje #makeuptools #beautyhaul #ofertas #sheinhaul #fyp
+
+**Comentario fijado:**
+🛒 Set de brochas → https://onelink.shein.com/65/6car1sqnqipc?ismg_ol=JwJGyNi30k4_01_KOC-C
+🎟️ Código: Z3FSYC5 · 💰 ARS$24.046 (-6%) · ⚡ Venta relámpago, termina pronto

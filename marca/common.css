@@ -1,0 +1,7 @@
+@font-face{font-family:Anton;src:url(Anton-Regular.ttf)}
+@font-face{font-family:Mont;src:url(Montserrat-900.ttf);font-weight:900}
+@font-face{font-family:Mont;src:url(Montserrat-800.ttf);font-weight:800}
+@font-face{font-family:Serif;src:url(Playfair-Italic.ttf);font-style:italic}
+/* Winter Palette */
+:root{--blue:#BFCFDE;--sangria:#940400;--latte:#FFF8E6;--coffee:#2D120D;--black:#0B0B0B}
+html,body{margin:0;width:1080px;height:1920px}
