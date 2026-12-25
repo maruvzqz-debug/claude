@@ -5,6 +5,13 @@ Dos herramientas que comparten las mismas plantillas de marca:
 1. **KEYMEX Caribe Studio** (`app/`): app web para armar fichas, lotes con drone, hooks, educativos, prueba social, slides de foto, stories y portadas de destacadas, con caption automática y exportación en ZIP.
 2. **Generador de reels** (`generate.mjs`): de una propiedad (link, fotos o video) saca carrusel, story, reel animado y caption.
 
+## Plan Q1 2027 · estética Bordó
+- `contenido/calendario-q1-2027.js`: 59 publicaciones (28 dic → 31 mar), 4 pilares, guion de placas, copy, CTA y datos a verificar.
+- `contenido/seo.js`: palabra clave y hashtags por publicación (volúmenes Semrush RD/EE.UU./AR) y posts que sirven para Reddit.
+- `node feed.mjs [--desde AAAA-MM-DD] [--hasta …] [--n 12]`: portadas Bordó (11 plantillas en `app/src/templates/Bordo.jsx`) + `contenido/salida/grilla.png`. Fotos en `contenido/fotos/<fecha>.jpg`.
+- `node contenido/plan.mjs`: genera la página del plan (`contenido/plan/index.html`).
+- Manuscrita: `assets/fonts/SloopScriptPro.(woff2|otf|ttf)` cuando llegue el archivo; mientras, fuente provisoria.
+
 ## Zonas seguras (todas las plantillas)
 | Formato | Regla |
 |---|---|
