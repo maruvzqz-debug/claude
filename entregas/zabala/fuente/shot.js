@@ -1,0 +1,5 @@
+const {chromium}=require('playwright'),fs=require('fs');(async()=>{const[,,mode,...r]=process.argv;const b=await chromium.launch({args:['--allow-file-access-from-files']});const p=await b.newPage({viewport:{width:1080,height:1920}});p.on('pageerror',e=>console.log('ERR',e.message));await p.goto('file://'+__dirname+'/index.html');
+await p.evaluate(async()=>{await Promise.all([600,700,800,900].map(w=>document.fonts.load(w+' 40px M')).concat(document.fonts.load('600 40px P')));for(const n of ['living','ia','balcon','suite1','suite2','bano','cocina','lavadero','cochera']){const i=new Image;i.src='img/'+n+'.jpg';await i.decode()}});
+if(mode=='t')for(const t of r){await p.evaluate(t=>render(t),+t);await p.waitForTimeout(60);await p.screenshot({path:`t/${(+t).toFixed(2).padStart(5,'0')}.jpg`,type:'jpeg',quality:80})}
+else{const[a,z]=r.map(Number);for(let i=a;i<z;i++){await p.evaluate(t=>new Promise(r=>{render(t);requestAnimationFrame(()=>r())}),i/30);await p.screenshot({path:`f/${String(i).padStart(5,'0')}.jpg`,type:'jpeg',quality:93})}}
+await b.close()})()
