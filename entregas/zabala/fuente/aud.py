@@ -1,7 +1,7 @@
 import numpy as np,wave
-R=44100;D=58;x=np.zeros(R*D);g=np.random.default_rng(3)
+R=44100;D=60;x=np.zeros(R*D);g=np.random.default_rng(3)
 def add(t,s,v):
-    i=int(t*R);n=min(len(s),len(x)-i);x[i:i+n]+=s[:n]*v
+    t=t+2 if t>=12.6 else t;i=int(t*R);n=min(len(s),len(x)-i);x[i:i+n]+=s[:n]*v
 def tt(d):return np.arange(int(d*R))/R
 def whoosh(d=.42):
     n=g.normal(size=int(d*R));f=np.fft.rfft(n);k=np.fft.rfftfreq(len(n),1/R);f*=np.exp(-((np.log(k+1)-np.log(1400))/.8)**2);s=np.fft.irfft(f,len(n));s*=np.sin(np.pi*np.linspace(0,1,len(s)))**2;return s/abs(s).max()
@@ -15,4 +15,5 @@ for t in(3,3.75,4.5,5.2,17.2,24.15,33.45,44.95):add(t,scr(),.28)
 for t in(5.88,8.95,15.8,34.1,45.0,49.85):add(t,thud(),.5)
 for a,d in((10.6,.7),(43.36,1.4)):
     for i in range(int(d/.055)):add(a+i*.055,tick(),.13)
+add(10.75,np.r_[np.zeros(int(1.9*R)),pop()],.3) # etiqueta balcones
 w=wave.open('audio/sfx.wav','wb');w.setparams((1,2,R,0,'NONE',''));w.writeframes((np.clip(x,-1,1)*32000).astype('<i2').tobytes())

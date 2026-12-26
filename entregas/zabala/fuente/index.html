@@ -21,7 +21,7 @@ svg{position:absolute;overflow:visible}
 <div id=z2 class="a tag" style="left:50%;top:1300px;font-size:62px">vecinos en tu piso</div></div>
 
 <div id=s2 class=sc><div class="a grid"></div><div id=t2 class="a h" style="top:270px;font-size:92px"></div>
-<svg width=1080 height=1920 id=plan></svg><div id=n2 class="a h" style="top:660px;font-size:250px;color:#fff;letter-spacing:-10px"></div><div id=n2b class="a h" style="top:925px;font-size:62px;color:#fff;letter-spacing:0">m² cubiertos</div>
+<svg width=1080 height=1920 id=plan></svg><div id=n2 class="a h" style="top:660px;font-size:250px;color:#fff;letter-spacing:-10px"></div><div id=n2b class="a h" style="top:925px;font-size:62px;color:#fff;letter-spacing:0">m² cubiertos</div><div id=n3 class="a tag" style="left:50%;top:1035px;font-size:46px;white-space:nowrap;background:#fff;color:#161616">+ 23 m² de balcones corridos</div>
 <div id=k1 class="a tag" style="left:110px;top:1215px;font-size:46px">✓ Palier privado</div><div id=k2 class="a tag r" style="left:430px;top:1315px;font-size:46px">✓ Puerta blindada</div></div>
 
 <div id=s3 class=sc style="background:#dcdad8"><div id=map class=a style="inset:0;transform-origin:560px 900px"><svg width=1080 height=1920 id=msvg></svg><img id=ed3 class=a src=img/edif.png style="left:545px;top:815px;width:215px;transform-origin:50% 100%;filter:drop-shadow(0 8px 10px #0007)"></div>
@@ -48,15 +48,15 @@ svg{position:absolute;overflow:visible}
 <div id=s9 class=sc><div class="a grid"></div><div id=t9 class="a h" style="top:260px;font-size:100px;line-height:1.25">En esta cuadra,<br><span class=hl>casi nunca</span></div><svg width=1080 height=1920 id=row></svg><img id=ed9 class=a src=img/edif.png style="left:300px;top:760px;width:480px;transform-origin:50% 100%;filter:drop-shadow(0 8px 14px #0006)"><div id=v9 class="a tag r" style="left:395px;top:690px;font-size:56px">En venta</div></div>
 
 <div id=s10 class="sc red"><div id=t10 class="a h" style="top:290px;font-size:122px">Coordiná<br>tu visita<br>privada</div>
-<div id=w10 class=a style="left:90px;width:900px;top:745px;background:#fff;color:#161616;padding:34px 20px 38px;text-align:center"><div style="font:600 42px P">Escribinos por WhatsApp</div><div style="font-weight:900;font-size:74px;letter-spacing:-2px;color:var(--r);white-space:nowrap">+54 9 11 2392-1812</div></div>
-<div id=r10 class="a h" style="top:1000px;font-size:42px;font-weight:700;letter-spacing:0;line-height:1.45">Piso único · 131 m² · 2 suites · Belgrano<br>USD 368.000 · Ref. KAP8356171</div>
-<div id=l10 class=a style="left:0;right:0;top:1170px;background:#fff;padding:44px 0 40px;text-align:center"><img src=img/logo_raw.png style="width:760px;display:block;margin:auto"></div>
-<div id=y10 class=a style="left:80px;right:80px;top:1445px;font:600 25px/1.4 M;text-align:center;text-wrap:balance">Corredora pública responsable: Mariana Parrinello Bienes Raíces, CUCICBA 8024. Medidas, expensas y datos aproximados, sujetos a verificación.<div style="margin-top:14px;font-size:22px;text-wrap:balance">Los agentes no ejercen el corretaje y será el Martillero a cargo quien firme la documentación de ley.</div></div></div>
+<div id=w10 class=a style="left:90px;width:900px;top:745px;background:#fff;color:#161616;padding:34px 20px 38px;text-align:center"><div style="font:600 42px P">Martin Sosa · WhatsApp</div><div style="font-weight:900;font-size:74px;letter-spacing:-2px;color:var(--r);white-space:nowrap">+54 9 11 3430-8620</div></div>
+<div id=r10 class="a h" style="top:985px;font-size:40px;font-weight:700;letter-spacing:0;line-height:1.36">Piso único · 2 suites · Belgrano<br>131 m² cubiertos + 23 m² de balcones<br>USD 368.000 · Ref. KAP8356171</div>
+<div id=l10 class=a style="left:0;right:0;top:1190px;background:#fff;padding:44px 0 40px;text-align:center"><img src=img/logo_raw.png style="width:760px;display:block;margin:auto"></div>
+<div id=y10 class=a style="left:80px;right:80px;top:1470px;font:600 26px/1.4 M;text-align:center;text-wrap:balance">Los agentes no ejercen el corretaje y será el Martillero a cargo quien firme la documentación de ley.</div></div>
 <div id=wipe class=a style="left:-20%;width:140%;height:2300px;top:0;background:var(--r)"></div>
 <div id=cap class=a></div><div id=grain class=a></div>
 <script>
 const $=i=>document.getElementById(i),cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),P=(t,a,d=.35)=>cl((t-a)/d),eo=x=>1-(1-x)**3,ei=x=>x<.5?4*x**3:1-(-2*x+2)**3/2,bk=x=>x<=0?0:x>=1?1:1+2.7*(x-1)**3+1.7*(x-1)**2;
-let T=0;const J=(k,a=.7)=>Math.sin(Math.floor(T*7)*12.9+k*78.2)*a; // temblor de stop-motion
+let T=0,H=0,RT=0;const J=(k,a=.7)=>Math.sin(Math.floor(RT*7)*12.9+k*78.2)*a; // temblor de stop-motion
 const pop=(i,a,r=0,out=1e9,x='')=>{const e=$(i),p=P(T,a,.3),q=P(T,out,.18);e.style.opacity=(T>=a&&q<1)?1:0;e.style.transform=`${x} scale(${bk(p)*(1-q)}) rotate(${r+J(i.length+r,.5)}deg)`};
 const show=(i,b)=>$(i).style.opacity=b?1:0,draw=(i,p)=>{$(i).style.strokeDashoffset=1-p;$(i).style.opacity=p>0?1:0};
 const slide=(i,a,dx,dy,r)=>{const p=eo(P(T,a,.45));$(i).style.opacity=T>=a?1:0;$(i).style.transform=`translate(${dx*(1-p)}px,${dy*(1-p)}px) rotate(${r*(1+2*(1-p))+J(dx,.25)}deg)`};
@@ -80,7 +80,7 @@ const U=[
 ()=>{const m=ei(P(T,8.95,.4));$('t2').innerHTML=T<8.95?'Un piso común':'<span class=hl>El piso completo</span>';$('t2').style.transform=`scale(${T<8.95?1:bk(P(T,8.95,.3))}) rotate(${T<8.95?0:-2}deg)`;
  const c=m>0?'#ad1d28':'#cfccc9';let s=`<g transform="rotate(${J(2,.3)} 540 800)"><rect x=130 y=470 width=820 height=680 fill=${c} stroke=#161616 stroke-width=16 />`;
  if(m<1)s+=`<g opacity=${1-m}><path d="M540 470 V1150 M130 810 H950" stroke=#161616 stroke-width=16 />`+['A','B','C','D'].map((l,i)=>{const x=335+i%2*410,y=640+(i>>1)*340,k=bk(P(T,7+i*.22,.25));return k?person(x,y,1.5*k,'#161616')+`<text x=${x} y=${y+138} text-anchor=middle font-size=44 font-weight=800>Depto ${l}</text>`:''}).join('')+'</g>';
- $('plan').innerHTML=s+`<rect x=490 y=1138 width=100 height=24 fill=#f3f1ef /></g>`;const q=eo(P(T,10.6,.9));$('n2').textContent=T<10.6?'':Math.round(131*q);show('n2',T>=10.6);show('n2b',T>=10.6);pop('k1',12.8,-2);pop('k2',13.95,1.5)},
+ $('plan').innerHTML=s+`<rect x=490 y=1138 width=100 height=24 fill=#f3f1ef /></g>`;const q=eo(P(T,10.6,.9));$('n2').textContent=T<10.6?'':Math.round(131*q);show('n2',T>=10.6);show('n2b',T>=10.6);$('n3').style.opacity=H>.05?1:0;$('n3').style.transform=`translateX(-50%) scale(${bk(P(H,.05,.3))}) rotate(${-1.5+J(5,.4)}deg)`;pop('k1',12.8,-2);pop('k2',13.95,1.5)},
 ()=>{const z=1.18-.18*eo(P(T,15.12,1.2))+.012*(T-15);$('map').style.transform=`scale(${z})`;const p=bk(P(T,15.55,.35));$('ed3').style.transform=`scale(${p}) translateY(${-160*(1-eo(P(T,15.55,.3)))}px)`;pop('m1',15.75,-3);draw('dl',P(T,17.2,.5));pop('m2',17.4,3);pop('m3',20.05,-2)},
 ()=>{$('p4').style.backgroundPosition=`${-1000-(T-21.4)*95}px 0`;pop('l1',22.8,-3,25.1);pop('l2',24,2,25.1);draw('ar',P(T,24.15,.35)*(T<25.1?1:0));slide('b4',25.2,1200,60,-1.5);pop('l3',26.1,-4)},
 ()=>{$('f5').style.transform=`rotate(${J(1,.2)-.8}deg) scale(${1+.008*(T-27.3)})`;const p=ei(P(T,28.5,.7));$('ai').style.clipPath=`inset(0 ${100-100*p}% 0 0)`;$('wl').style.left=(16+988*p)+'px';show('wl',p>0&&p<1);show('ail',p>.02);pop('t5a',27.35,0,28.45);pop('t5b',28.65,-2)},
@@ -89,7 +89,8 @@ const U=[
 ()=>{pop('q8',42.3,-2);show('u8',T>43.3);const p=eo(P(T,43.36,1.7));$('n8').textContent=T<43.36?'':Math.round(368*p)+'.000';$('n8').style.transform=`scale(${1+.05*Math.sin(Math.PI*P(T,44.9,.3))})`;draw('un',P(T,44.95,.4));show('x8',T>45.05)},
 ()=>{$('t9').style.transform=`rotate(${-1+J(4,.3)}deg)`;$('t9').querySelector('span').style.opacity=T>47.85?1:0;const p=bk(P(T,46.1,.35));$('ed9').style.transform=`scale(${p})`;pop('v9',48.6,-5)},
 ()=>{pop('t10',49.85,-2);slide('w10',50.6,0,900,0);show('r10',T>51.3);slide('l10',51.7,0,900,0);$('l10').style.transform=$('l10').style.transform.replace(/rotate.*/,'');$('w10').style.scale=1+.035*Math.max(0,Math.sin((T-53)*5))*(T>53?1:0);show('y10',T>52.2)}];
-window.render=t=>{T=t;let k=S.findIndex((a,i)=>t>=a&&t<S[i+1]);U.forEach((f,i)=>$('s'+(i+1)).style.display=i==k?'block':'none');U[k]();
+window.render=r=>{const t=r<12.6?r:Math.max(12.6,r-2);H=cl(r-12.6,0,2);RT=r;T=t; // 2 s insertados: balcones
+ let k=S.findIndex((a,i)=>t>=a&&t<S[i+1]);U.forEach((f,i)=>$('s'+(i+1)).style.display=i==k?'block':'none');U[k]();
  let w=-1;[S[2],S[3],S[6],S[9]].forEach(a=>{if(Math.abs(t-a)<.2)w=(t-a+.2)/.4});$('wipe').style.display=w<0?'none':'block';$('wipe').style.background=t>30?'#161616':'#ad1d28';$('wipe').style.transform=`translateY(${2100-4300*w}px) rotate(-4deg)`;
- let c='';caps.forEach(x=>{if(t>=x[0]-.04)c=x[1]});$('cap').innerHTML=c?`<span>${c}</span>`:'';const g=Math.floor(t*8);$('grain').style.transform=`translate(${g*37%90}px,${g*53%90}px)`};
+ let c='';caps.forEach(x=>{if(t>=x[0]-.04)c=x[1]});if(H>0&&H<2)c='más 23 de balcones corridos,';$('cap').innerHTML=c?`<span>${c}</span>`:'';const g=Math.floor(r*8);$('grain').style.transform=`translate(${g*37%90}px,${g*53%90}px)`};
 render(0)</script>
