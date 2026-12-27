@@ -13,7 +13,7 @@ Sus unidades Flex tienen 3 habitaciones y 2 cocinas: las usás completas o alqui
 ✅ el impuesto anual a la propiedad (IPI), por hasta 15 años
 En un estudio de US$ 86.539, solo ese 3% son US$ 2.596.
 
-💰 Estudios desde US$ 86.539
+💰 Estudios desde US$ 86.539 · Unidad Flex de 127,72 m²: US$ 251.103
 🗓️ Entrega estimada: noviembre de 2028
 
 ¿Un alquiler, o dos? Comentá BLEND y vemos qué unidad te conviene.
