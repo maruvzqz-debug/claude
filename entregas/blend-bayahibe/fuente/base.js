@@ -1,5 +1,5 @@
 const $=i=>document.getElementById(i),cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),P=(t,a,d=.35)=>cl((t-a)/d),eo=x=>1-(1-x)**3,ei=x=>x<.5?4*x**3:1-(-2*x+2)**3/2,bk=x=>x<=0?0:x>=1?1:1+2.7*(x-1)**3+1.7*(x-1)**2;
-let T=0;const EV={pop:{},slide:{},draw:{},thud:{},tick:{}};
+let T=0,OF=0,CO=0;const EVR={pop:{},slide:{},draw:{},thud:{},tick:{}},EV={};for(const g in EVR)EV[g]=new Proxy(EVR[g],{set(o,k,v){o[k]=Array.isArray(v)?[v[0]+CO,v[1]]:v+CO;return true}});
 const J=(k,a=.7)=>Math.sin(Math.floor(T*7)*12.9+k*78.2)*a;
 const pop=(i,a,r=0,out=1e9,x='')=>{EV.pop[i+a]=a;const e=$(i),p=P(T,a,.3),q=P(T,out,.18);e.style.opacity=(T>=a&&q<1)?1:0;e.style.transform=`${x} scale(${bk(p)*(1-q)}) rotate(${r+J(i.length+r,.5)}deg)`};
 const show=(i,b)=>$(i).style.opacity=b?1:0;
@@ -13,7 +13,7 @@ marina:'<path d="M72 28 V94 H36Z" fill=#ad1d28 /><path d="M82 44 V94 H110Z" fill
 golf:'<path d="M66 30 L112 48 L66 66Z" fill=#ad1d28 /><path d="M64 28 V112" stroke=#ad1d28 stroke-width=8 stroke-linecap=round /><ellipse cx=70 cy=116 rx=40 ry=9 fill=#ad1d28 />',
 lago:'<path d="M28 60 q12 -14 24 0 t24 0 t24 0 t24 0 M28 84 q12 -14 24 0 t24 0 t24 0 t24 0 M28 108 q12 -14 24 0 t24 0 t24 0 t24 0" stroke=#ad1d28 stroke-width=10 fill=none stroke-linecap=round />'};
 const ico=(k,s=150)=>`<svg class=ic style="position:static;width:${s}px;height:${s}px" viewBox="0 0 150 150">${IC[k]}</svg>`;
-let n=0,SC=[];const add=(t0,cls,html,fn,wipe)=>{const id='sc'+(++n);SC.push({id,t0,fn,wipe});if(html!=null)document.body.insertAdjacentHTML('beforeend',`<div id=${id} class="sc ${cls}">${html}</div>`);return id};
+let n=0,SC=[];const add=(t0,cls,html,fn,wipe)=>{const id='sc'+(++n);SC.push({id,t0,fn,wipe,off:OF});if(html!=null)document.body.insertAdjacentHTML('beforeend',`<div id=${id} class="sc ${cls}">${html}</div>`);return id};
 const GR='<div class="a grid"></div>';
 
 // ---------- mapa: una sola escena reutilizable ----------
@@ -76,8 +76,8 @@ function villa(o){const K=o.k||22,ox=o.x||540,oy=o.y||560,p=(x,y,z=0)=>[(ox+(x-y
  if(d>0){s+=palm(18.6,20.5,bk(d));s+=palm(5,22,bk(d)*.85)}
  return s}
 
-let CAPS=[];
+let CAPS=[];const CP=l=>l.forEach(([a,b])=>CAPS.push([a+OF,b]));
 const fin=()=>{document.body.insertAdjacentHTML('beforeend','<div id=wipe class=a style="left:-20%;width:140%;height:2300px;top:0"></div><div id=cap class=a></div><div id=grain class=a></div>');
-window.render=t=>{T=t;let k=0;SC.forEach((s,i)=>{if(t>=s.t0)k=i});SC.forEach(s=>$(s.id).style.display=s.id==SC[k].id?'block':'none');SC[k].fn();
- let w=-1,c0;SC.forEach(({t0,wipe})=>{if(wipe&&Math.abs(t-t0)<.2){w=(t-t0+.2)/.4;c0=wipe}});$('wipe').style.display=w<0?'none':'block';$('wipe').style.background=c0||'';$('wipe').style.transform=`translateY(${2100-4300*w}px) rotate(-4deg)`;
+window.render=t=>{T=t;let k=0;SC.forEach((s,i)=>{if(t>=s.t0+s.off)k=i});SC.forEach(s=>$(s.id).style.display=s.id==SC[k].id?'block':'none');T=t-(CO=SC[k].off);SC[k].fn();
+ let w=-1,c0;SC.forEach(({t0,wipe,off})=>{if(wipe&&Math.abs(t-t0-off)<.2){w=(t-t0-off+.2)/.4;c0=wipe}});$('wipe').style.display=w<0?'none':'block';$('wipe').style.background=c0||'';$('wipe').style.transform=`translateY(${2100-4300*w}px) rotate(-4deg)`;
  let c='';CAPS.forEach(x=>{if(t>=x[0]-.04)c=x[1]});$('cap').innerHTML=c?`<span>${c}</span>`:'';const g=Math.floor(t*8);$('grain').style.transform=`translate(${g*37%90}px,${g*53%90}px)`};render(0)};

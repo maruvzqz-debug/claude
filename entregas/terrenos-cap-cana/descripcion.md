@@ -1,6 +1,6 @@
 Este terreno está vacío. Y eso es lo mejor que tiene. 🌴
 
-📍 ¿Por qué importa tanto Cap Cana? Es una ciudad privada de más de 10.000 hectáreas, con playa, marina y golf, a unos 10 minutos del aeropuerto de Punta Cana. Su cancha Punta Espada, de Jack Nicklaus, figura entre las mejores del Caribe.
+📍 ¿Por qué importa tanto Cap Cana? Es una ciudad privada de más de 10.000 hectáreas, con playa, marina y golf, a unos 15 minutos del aeropuerto de Punta Cana. Su cancha Punta Espada, de Jack Nicklaus, figura entre las mejores del Caribe.
 
 Y acá, la villa la pensás vos:
 

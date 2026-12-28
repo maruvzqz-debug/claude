@@ -5,7 +5,7 @@ Un solo departamento. Dos alquileres. 🌴
 Sus unidades Flex tienen 3 habitaciones y 2 cocinas: las usás completas o alquilás cada parte por separado.
 
 1️⃣ Alquiler tradicional: en Bayahíbe hay departamentos amueblados publicados desde US$ 700 por mes.
-2️⃣ Alquiler temporal: la tarifa media es de US$ 84 la noche.
+2️⃣ Alquiler temporal: en Airbnb, los alojamientos más populares de Bayahíbe promedian US$ 87 la noche.
 
 🏛️ ¿Qué es CONFOTUR? El Consejo de Fomento Turístico, que da incentivos a proyectos turísticos en República Dominicana (Ley 158-01).
 ¿En qué te beneficia? El primer comprador puede no pagar:
@@ -14,6 +14,7 @@ Sus unidades Flex tienen 3 habitaciones y 2 cocinas: las usás completas o alqui
 En un estudio de US$ 86.539, solo ese 3% son US$ 2.596.
 
 💰 Estudios desde US$ 86.539 · Unidad Flex de 127,72 m²: US$ 251.103
+💳 Con planes de financiación: pedime el detalle
 🗓️ Entrega estimada: noviembre de 2028
 
 ¿Un alquiler, o dos? Comentá BLEND y vemos qué unidad te conviene.
@@ -21,6 +22,6 @@ En un estudio de US$ 86.539, solo ese 3% son US$ 2.596.
 @maruvazquez.keymex
 
 Código 1055 · KEYMEX Caribe
-Imágenes ilustrativas. Precios y disponibilidad sujetos a cambio. Alquileres: Inmobiliaria Bayahibe (dic. 2026) y AirROI (abr. 2025 a mar. 2026). Son referencia de la zona, no una renta garantizada. El beneficio de CONFOTUR depende de la resolución del proyecto y de cada caso: confirmalo con tu abogado.
+Imágenes ilustrativas. Precios y disponibilidad sujetos a cambio. Alquileres: Inmobiliaria Bayahibe (dic. 2026) y Airbnb (dic. 2026). Son referencia de la zona, no una renta garantizada. El beneficio de CONFOTUR depende de la resolución del proyecto y de cada caso: confirmalo con tu abogado.
 
 #Bayahibe #RepublicaDominicana #InvertirEnElCaribe #CONFOTUR #KEYMEX

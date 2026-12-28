@@ -1,0 +1,2 @@
+node shot.js ev $1; python3 aud.py $1
+ffmpeg -y -v error -i audio/vo2.mp3 -stream_loop -1 -i ../loop.mp3 -i audio/sfx.wav -filter_complex "[0]aresample=48000,highpass=f=70,loudnorm=I=-15:TP=-2,apad=whole_dur=$1,aresample=48000,asplit[v][k];[1]aresample=48000,volume=0.42,atrim=0:$1,afade=out:st=$(($1-3)):d=2.5[m];[m][k]sidechaincompress=threshold=0.03:ratio=5:attack=25:release=350[d];[2]aresample=48000,volume=0.7[s];[v][d][s]amix=3:normalize=0,loudnorm=I=-14:TP=-1.5,aresample=48000,atrim=0:$1" -ac 2 audio/mix.wav
