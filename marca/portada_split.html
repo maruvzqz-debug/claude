@@ -1,0 +1,18 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css"><style>
+/* Variante "split": arriba Whispy Blue con el TÍTULO protagonista, abajo Cosmic Latte con la foto recortada. Zona segura 3:4: y 240–1680 */
+body{background:var(--latte);position:relative;overflow:hidden}
+.top{position:absolute;top:0;left:0;right:0;height:820px;background:var(--blue)}
+.kick{position:absolute;top:262px;left:70px;font-family:Mont;font-weight:900;font-size:38px;letter-spacing:5px;color:var(--latte);background:var(--sangria);padding:8px 20px;border-radius:10px;text-transform:uppercase}
+.hook{position:absolute;top:350px;left:70px;right:70px;font-family:Anton;font-size:128px;line-height:.98;color:var(--black);text-transform:uppercase}
+.photo{position:absolute;top:740px;left:70px;right:70px;height:640px;border-radius:30px;background:#fff url(__IMG__) __POS__/cover;box-shadow:0 30px 70px rgba(45,18,13,.25)}
+.row{position:absolute;top:1430px;left:70px;right:70px;display:flex;align-items:center;justify-content:space-between}
+.price{font-family:Anton;font-size:120px;line-height:1;color:var(--coffee)}
+.price small{font-family:Mont;font-weight:900;font-size:44px;background:var(--sangria);color:var(--latte);padding:6px 14px;border-radius:10px;vertical-align:middle;margin-left:10px}
+.code{text-align:right;font-family:Serif;font-style:italic;font-size:40px;color:var(--coffee)}
+.code b{display:block;font-family:Anton;font-style:normal;font-weight:400;font-size:74px;color:var(--sangria);letter-spacing:3px;line-height:1}
+.sub{position:absolute;top:1590px;left:70px;font-family:Mont;font-weight:800;font-size:36px;color:var(--coffee)}
+</style></head><body><div class="top"></div>
+<div class="kick">__KICK__</div><div class="hook">__L1__<br>__L2__</div>
+<div class="photo"></div>
+<div class="row"><div class="price">__PRICE__<small>__OFF__</small></div><div class="code">mi código<b>__CODE__</b></div></div>
+<div class="sub">__SUB__</div></body></html>

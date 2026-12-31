@@ -5,7 +5,7 @@ Hashtags revisados el 31/12/2026. Cada descripción lleva **5 hashtags** (en Ins
 | # | Lugar | Qué va | Ejemplos |
 |---|---|---|---|
 | 1 | Producto en español | lo que la gente escribe en el buscador | #topdeencaje #fundaiphone #conjuntodeportivo #bikinis |
-| 2 | Tendencia del momento | ir cambiando cada semana | #TikTokMeHizoComprarlo (20,8 M de vistas en AR en 2026) · #verano2027 · #añonuevo2027 (hasta el 2/1) · #CyberMonday / #BlackFriday cuando vuelvan |
+| 2 | Tendencia del momento | ir cambiando cada semana | #TikTokMeHizoComprarlo (20,8 M de vistas en AR en 2026) · #verano2027 · #añonuevo2027 (hasta el 2/1) · #newyearnewme (retos de enero) · #CyberMonday / #BlackFriday cuando vuelvan |
 | 3 | SHEIN + país | ir alternando el país | #sheinargentina #sheinchile #sheinuruguay #sheinparaguay |
 | 4 | Moda + otro país | otro país distinto al del lugar 3 | #modaargentina #modachile #modauruguaya #ropauruguay #ofertaschile |
 | 5 | Búsqueda de cupones | fijo | #codigodescuento |

@@ -207,3 +207,39 @@ El conjunto que vas a usar TODO el verano 🤎 Top halter con escote en V y shor
 🛒 Conjunto halter marrón: https://onelink.shein.com/65/6cyz7td8ri2z?ismg_ol=HSqc7IXXJwS_01_KOC-C
 🎟️ Código: 647P4B8 · 💰 ARS$32.092
 ```
+
+---
+
+## 13. SHEIN – Sandalias de taco estampado cebra (código 3H74VH5)
+
+**Descripción:**
+```
+Sandalias de taco con estampado cebra: el nuevo nude 🦓 Textura peluda, taco finito y punta abierta, ideales para vacaciones, la playa de noche o un festival. Salen ARS$38.946 (-15%) y si es tu primera compra tenés cupón de -50%. Usá mi código 3H74VH5 ✨
+👉 Link en mi bio
+
+#sandaliasdetaco #añonuevo2027 #sheinparaguay #modaargentina #codigodescuento
+```
+
+**Comentario fijado:**
+```
+🛒 Sandalias cebra: https://onelink.shein.com/65/6cz50wo5epze?ismg_ol=KWPo6RINWUW_01_KOC-C
+🎟️ Código: 3H74VH5 · 💰 ARS$38.946 (-15%) · 🎁 -50% nuevas usuarias
+```
+
+---
+
+## 14. SHEIN – Carpeta portapapeles con guardado (código KDHNF3D)
+
+**Descripción:**
+```
+Carpeta portapapeles con guardado: adiós al caos de papeles 📋 Tablero con clip para escribir parada y adentro entran hasta 200 hojas A4, lapiceras y el celu. 7 colores pastel, ideal para la facu o la oficina. Sale ARS$30.866 (-15%) y con cupón de -50% en tu primera compra. Código KDHNF3D ✨
+👉 Link en mi bio
+
+#papeleria #newyearnewme #sheinuruguay #ofertaschile #codigodescuento
+```
+
+**Comentario fijado:**
+```
+🛒 Carpeta portapapeles: https://onelink.shein.com/65/6cz55qavdnoz?ismg_ol=JEQG42GAkhX_01_KOC-C
+🎟️ Código: KDHNF3D · 💰 ARS$30.866 (-15%) · 🎁 -50% nuevas usuarias
+```
