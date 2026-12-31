@@ -189,3 +189,21 @@ Tu celu merece este cambio de look 💙 Funda de lunares blancos sobre azul prof
 🛒 Funda de lunares: https://onelink.shein.com/65/6cebat27uwpz?ismg_ol=5TOyfkcEk6Z_01_KOC-C
 🎟️ Código: 2339E6V · 💰 ARS$8.340 (-56%)
 ```
+
+---
+
+## 12. SHEIN – Conjunto halter + short tiro alto marrón (código 647P4B8)
+
+**Descripción:**
+```
+El conjunto que vas a usar TODO el verano 🤎 Top halter con escote en V y short de tiro alto en tono chocolate: sirve para correr, para el gym o para un café con amigas. Sale ARS$32.092 en la venta relámpago. Usá mi código 647P4B8 ✨
+👉 Link en mi bio
+
+#matchingset #gymoutfit #sheinfinds #outfitdeverano #sheincode
+```
+
+**Comentario fijado:**
+```
+🛒 Conjunto halter marrón: https://onelink.shein.com/65/6cyz7td8ri2z?ismg_ol=HSqc7IXXJwS_01_KOC-C
+🎟️ Código: 647P4B8 · 💰 ARS$32.092
+```

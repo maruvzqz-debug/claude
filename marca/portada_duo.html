@@ -1,0 +1,19 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css"><style>
+/* Variante Coffee Bean "dúo": dos fotos (frente/espalda) y el PRECIO como protagonista. Zona segura 3:4: y 240–1680 */
+body{background:var(--coffee);position:relative;overflow:hidden}
+.kick{position:absolute;top:262px;left:0;right:0;text-align:center;font-family:Serif;font-style:italic;font-size:56px;color:var(--blue)}
+.hook{position:absolute;top:335px;left:0;right:0;text-align:center;font-family:Anton;font-size:112px;line-height:1;color:var(--latte);text-transform:uppercase}
+.p{position:absolute;top:600px;width:450px;height:640px;border-radius:24px;border:8px solid var(--latte);box-shadow:0 26px 60px rgba(11,11,11,.5)}
+.p1{left:75px;transform:rotate(-4deg);background:url(__IMG__) 50% 30%/cover}
+.p2{right:75px;top:640px;transform:rotate(4deg);background:url(__IMG2__) 50% 20%/cover}
+.tag{position:absolute;font-family:Mont;font-weight:900;font-size:30px;letter-spacing:3px;background:var(--sangria);color:var(--latte);padding:6px 16px;border-radius:8px}
+.price{position:absolute;top:1320px;left:0;right:0;text-align:center;font-family:Anton;font-size:200px;line-height:1;color:var(--blue)}
+.code{position:absolute;top:1550px;left:50%;transform:translateX(-50%);white-space:nowrap;background:var(--latte);color:var(--coffee);font-family:Mont;font-weight:900;font-size:44px;padding:12px 30px;border-radius:50px}
+.code b{font-family:Anton;font-weight:400;font-size:58px;color:var(--sangria);letter-spacing:3px;margin-left:8px}
+</style></head><body>
+<div class="kick">__KICK__</div><div class="hook">__L1__<br>__L2__</div>
+<div class="p p1"></div><div class="p p2"></div>
+<div class="tag" style="top:1210px;left:120px;transform:rotate(-4deg)">FRENTE</div>
+<div class="tag" style="top:1250px;right:120px;transform:rotate(4deg)">ESPALDA</div>
+<div class="price">__PRICE__</div>
+<div class="code">CÓDIGO<b>__CODE__</b></div></body></html>
